@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-11-16T10:30:11Z",
+  "checked_at": "2026-11-23T11:37:42Z",
   "total": 434,
-  "dead_count": 25,
+  "dead_count": 24,
   "dead": [
     {
       "id": "5",
@@ -149,13 +149,6 @@
       "title": "Tiny Tools",
       "status": null,
       "reason": "[Errno -2] Name or service not known"
-    },
-    {
-      "id": "347",
-      "url": "https://sleazyfork.org/en",
-      "title": "SleazyFork — Userscript Repository",
-      "status": 503,
-      "reason": "Service Unavailable"
     },
     {
       "id": "354",
