@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-11-23T11:37:42Z",
+  "checked_at": "2026-11-30T12:47:21Z",
   "total": 434,
-  "dead_count": 24,
+  "dead_count": 27,
   "dead": [
     {
       "id": "5",
@@ -30,6 +30,13 @@
       "title": "Solo — Free AI Website Creator",
       "status": 406,
       "reason": "Not Acceptable"
+    },
+    {
+      "id": "51",
+      "url": "https://www.multpl.com/s-p-500-pe-ratio",
+      "title": "Multpl — S&P 500 PE Ratio",
+      "status": null,
+      "reason": "[Errno 111] Connection refused"
     },
     {
       "id": "58",
@@ -116,11 +123,11 @@
       "reason": "Remote end closed connection without response"
     },
     {
-      "id": "221",
-      "url": "https://github.com/4ier/neo",
-      "title": "4ier/neo",
-      "status": 404,
-      "reason": "Not Found"
+      "id": "249",
+      "url": "https://nextcloud.com/",
+      "title": "NextCloud",
+      "status": null,
+      "reason": "[Errno 101] Network is unreachable"
     },
     {
       "id": "258",
@@ -135,6 +142,13 @@
       "title": "Lovable Docs — Inspiration",
       "status": 404,
       "reason": "Not Found"
+    },
+    {
+      "id": "279",
+      "url": "http://www.rxsy.net/2024/04/between-you-and-sea/",
+      "title": "Photography — 大胆构图",
+      "status": 500,
+      "reason": "Internal Server Error"
     },
     {
       "id": "302",
@@ -170,6 +184,13 @@
       "title": "GS Quant",
       "status": null,
       "reason": "The read operation timed out"
+    },
+    {
+      "id": "448",
+      "url": "https://snipp.in/",
+      "title": "Snipp.in - In browser notes and code snippets",
+      "status": 402,
+      "reason": "Payment Required"
     }
   ]
 }
